@@ -2,6 +2,7 @@
 #show title: set align(center)
 #show title: set block(below: 1.2em)
 #show heading.where(level: 1): set block(above: 2em, below: 1.4em)
+#show heading.where(level: 2): set block(above: 2em, below: 1em)
 #show line: set block(above: 1.7em, below: 1.7em)
 #show link: set text(fill: blue)
 #show link: underline
@@ -49,22 +50,22 @@
 
 = Four Pillars
 
-#include "sections/system-thinking-architecture.typ"
-#line(length: 100%, stroke: (paint: gray, dash: "dashed"))
+#include "sections/four-pillars/system-thinking-architecture.typ"
 
 
-#include "sections/force-multiplication.typ"
-#line(length: 100%, stroke: (paint: gray, dash: "dashed"))
+#include "sections/four-pillars/force-multiplication.typ"
 
-#include "sections/influence-without-authority.typ"
-#pagebreak()
+#include "sections/four-pillars/influence-without-authority.typ"
 
-#include "sections/business-alignment.typ"
+#include "sections/four-pillars/business-alignment.typ"
 #pagebreak()
 
 #include "sections/menditect-curriculum.typ"
-#pagebreak()
+// #pagebreak()
 
+#include "sections/timeline.typ"
+#pagebreak()
+ 
 #include "sections/glossary.typ"
 #pagebreak()
 

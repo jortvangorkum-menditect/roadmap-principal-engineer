@@ -6,7 +6,6 @@ Moving from "writing code" to "designing systems." You need to move beyond makin
 
 *Key Action* -- Move from Monolithic design to Distributed System patterns
 
-== Curriculum 
+=== Curriculum 
 - Learn Domain-Driven Design (DDD) to better define boundaries between services.
 - Write a "Design Doc" (RFC) for a hypothetical architectural refactor of our current system.
-

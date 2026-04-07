@@ -15,7 +15,6 @@
 - #link("https://wasp.sh/blog/2023/12/05/writing-rfcs", "On the Importance of RFCs in Programming")
 - #link("https://newsletter.pragmaticengineer.com/i/60480995/companies-that-use-rfcs-or-design-docs", "Companies that use RFCs or Design Docs")
 - #link("https://www.industrialempathy.com/posts/design-docs-at-google/", "Design docs at Google")
-- 
 
 == Domain Driven Design (DDD)
 - #link("https://fabiofumarola.github.io/nosql/readingMaterial/Evans03.pdf", "Domain-Driven Design by Eric Evans (2003)")
