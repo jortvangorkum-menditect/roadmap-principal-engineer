@@ -5,8 +5,10 @@
 The Goal: Move from designing isolated components to ensuring the resilience of the whole distributed ecosystem.
 - Apply Domain-Driven Design (DDD)
   - Give a workshop where you need to use DDD to create a design which can be used to implement a system.
+  - Design kunnen uitleggen aan bijvoorbeeld Cuneyt LiYu Daniel in combinatie met tech talk
 - Write a RFC (Request for Comments)
   - Write a RFC for rewriting the MTA Plugin from entirely Java into Mendix/Java mix.
+  - Meer mappen op Mendix dan binnen Menditect
 
 == Force Multiplication
 
@@ -15,6 +17,7 @@ The Goal: Scale your impact from 1:1 mentorship to enabling all developers. Shif
   - You have multiple products. Start documenting why certain frameworks or patterns were chosen for these tools. 
 - Host a Tech Talk Series
   - Present a recently implemented feature where multiple choices were made. And explain the problem / goal and how we got to the solution.
+  - Once per month
 - Scale Mentorship
   - Define process templates for developers so they know what is important when developing. This makes it easier for developers to start developing and to eventually review the code. For example, write a process template for creating Java Actions to extend Mendix functionality
 
@@ -23,6 +26,7 @@ The Goal: Scale your impact from 1:1 mentorship to enabling all developers. Shif
 The Goal: Drive consensus and align stakeholders before writing code.
 - Lead a Cross-Product Initiative
   - Take ownership of an initiative that spans multiple areas—for instance, standardizing logging and monitoring across both the Java libraries and the AWS service.
+  - Monitoring van applicaties
 - Mediate Technical Disagreements
   - As your team discusses how to build the next Mendix extension, practice objectively mediating debates
 

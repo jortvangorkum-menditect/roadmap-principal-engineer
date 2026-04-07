@@ -21,7 +21,7 @@ To structure this learning path effectively, it is necessary to define the envir
     [High-impact delivery and problem solving (The "Architect").],
 
     [*Technical Depth*],
-    [Deep domain expertise in a specific stack/platform over years.],
+    [Deep domain expertise over years.],
     [Broad "polyglot" expertise; recognizing patterns across different stacks.],
 
     [*Success Metric*],
